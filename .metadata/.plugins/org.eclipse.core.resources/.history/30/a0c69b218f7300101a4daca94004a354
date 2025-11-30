@@ -1,0 +1,68 @@
+package com.javatech.io.patterns;
+
+import java.util.Scanner;
+
+public class Arrays {
+	public static void main(String[] args) {
+		//creating an array method 1.
+//		int[] marks = new int[3];
+//		marks[0]=97;
+//		marks[1]=70;
+//		marks[2]=40;
+//		
+//		//Creating an array of method 2.
+//		int[] marks1= {1,3,4,5,5,6};
+		
+//		Scanner sc = new Scanner(System.in);
+//		int n = sc.nextInt();
+//		
+//		int num[] = new int[n];
+//		// taking array input
+//		for(int i=0; i<num.length; i++) {
+//			num[i] = sc.nextInt();
+//		}
+//		
+//		// printing array elements.
+//		for(int i=0; i<num.length; i++) {
+//			System.out.print(num[i]+" ");
+//			
+//		}
+		
+//		Scanner sc = new Scanner(System.in);
+//		String name = sc.nextLine();
+//		
+//		String[] nums = new String[4];
+//		for(int i=0; i<nums.length; i++) {
+//			nums[i] = sc.nextLine();
+//		}
+//		for(int i=0; i<nums.length; i++) {
+//			System.out.println(nums[i]+" ");
+//		}
+//		
+//	}
+		
+	Scanner sc = new Scanner(System.in);
+	int n = sc.nextInt();
+	
+	int[] num = new int[n];
+	
+	for(int i=0; i<n; i++) {
+		num[i] = sc.nextInt();
+	}
+	
+	int max = Integer.MIN_VALUE;
+	int min = Integer.MAX_VALUE;
+	
+	for(int i=0; i<num.length; i++) {
+		if(num[i] < min) {
+			min=num[i];
+		}
+		if(num[i] > max) {
+			max=num[i];
+		}
+		
+	}
+	System.out.println("Largest ele is: "+max);
+	System.out.println("Smallest ele is: "+min);
+	}
+}

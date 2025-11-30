@@ -1,0 +1,16 @@
+
+public class Swap2 extends Swap {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+		Swap2 obj=new Swap2();
+		obj.featching();
+
+	}
+	public void featching()
+	{
+			
+	}
+}
+ 

@@ -1,0 +1,28 @@
+package com.javatech.io.Collection_Framework;
+import java.util.*;
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		List<String> list = new ArrayList<>();
+		
+		//adding the list
+		list.add("apple");
+		list.add("banana");
+		list.add("orange");
+		
+		//Iterating
+		System.out.println("use for-each loop");
+		for(String fruit: list) {
+			System.out.println(fruit);
+		}
+		
+		// Removing
+//		list.remove("banana");
+//		System.out.println("After removal" +list);
+		
+		//Random access
+		System.out.println("First element"+ list.get(0));
+	}
+
+}

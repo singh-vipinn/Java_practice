@@ -1,0 +1,111 @@
+package com.javatech.io.Collection_Framework;
+
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+//import java.util.LinkedList;
+import java.util.Set;
+import java.util.TreeSet;
+
+//import java.util.*;
+//ArrayList
+//public class Main {
+
+//	public static void main(String[] args) {
+//		// TODO Auto-generated method stub
+//		List<String> list = new ArrayList<>();
+//		
+//		//adding the list
+//		list.add("apple");
+//		list.add("banana");
+//		list.add("orange");
+//		
+//		//Iterating
+//		System.out.println("use for-each loop");
+//		for(String fruit: list) {
+//			System.out.println(fruit);
+//		}
+//		
+//		// Removing
+//		list.remove("banana");
+//		System.out.println("After removal" +list);
+//		
+//		//Random access
+//		System.out.println("First element: "+ list.get(0));
+//	}
+	
+//}
+
+//Linked List
+
+//class Main {
+//	public static void main(String[] args) {
+//		LinkedList<Integer> list = new LinkedList<>();
+//		
+//		list.add(10);
+//		list.add(20);
+//		list.addFirst(5);
+//		list.addLast(25);
+//		
+//		System.out.println("LinkedList:"+ list);
+//		
+//		list.removeFirst();
+//		list.removeLast("After removals: "+ list);
+//	}
+//}
+
+
+//HashSet
+
+//class Main {
+//	public static void main(String[] args) {
+//		Set<String> set = new HashSet<>();
+//		
+//		set.add("java");
+//		set.add("python");
+//		set.add("c++");
+//		set.add("java");
+//		
+//		System.out.println("HashSet: "+set);
+//		System.out.println("Contais java?: "+set.contains("java"));
+//	}
+//}
+
+//TreeSet
+
+//class Main {
+//	public static void main(String[] args) {
+//		TreeSet<Integer> set = new TreeSet<>();
+//		
+//		set.add(54);
+//		set.add(20);
+//		set.add(40);
+//		set.add(10);
+//		System.out.println("Sorted TreeSet: "+set);
+//		System.out.println("First: "+set.first());
+//		System.out.println("First: "+set.last());
+//	}
+//}
+
+
+//HashMap
+
+class Main {
+	public static void main(String[] args) {
+		HashMap<Integer, String> map = new HashMap<>();
+		
+		//adding
+		map.put(1, "one");
+		map.put(2, "two");
+		map.put(3, "three");
+		map.put(4, "four");
+		
+		//access
+		System.out.println("value for key 2: "+map.get(2));
+		
+		for(Map.Entry<Integer,String> entry : map.entrySet()) {
+			System.out.println(entry.getKey()+"->"+entry.getValue());
+		}
+		
+	}
+}

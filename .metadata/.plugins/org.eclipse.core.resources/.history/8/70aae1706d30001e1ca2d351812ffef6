@@ -1,0 +1,22 @@
+
+public class Main_area 
+{
+
+	public static void main(String[] args)
+	{
+																		// TODO Auto-generated method stub
+
+		Area_inf geometry = new Area_inf();
+
+		geometry.Circle();
+
+		geometry.Square();
+
+		geometry.Rectangle();
+
+		geometry.Triangle();
+
+		}
+	}
+
+

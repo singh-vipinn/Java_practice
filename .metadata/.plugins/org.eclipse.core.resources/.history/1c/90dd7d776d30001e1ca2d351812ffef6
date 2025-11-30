@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Triangle 
+{
+
+	public void Triangle()
+	{
+
+		// TODO Auto-generated method stub
+
+		Scanner kb4 = new Scanner(System.in);
+
+		System.out.println("Enter the base of the Triangle");
+
+		double base = kb4.nextInt();
+
+		System.out.println("Enter the height of the Triangle");
+
+		double h = kb4.nextInt();
+
+		double areaOfTriangle = 0.5 * base * h;
+
+		System.out.println("Area of the Triangle is " + areaOfTriangle);
+
+		}
+}

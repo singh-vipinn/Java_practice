@@ -1,0 +1,83 @@
+
+import java.util.*;
+// Write your first java program.
+//public class Java_demo {     //this is the java class
+//	public static void main(String[] args) {        //this is the main function of java
+//		System.out.println("Hello world this is my first java program:");     //This is the print function in java
+//	}
+//}
+
+//Functions/method in java
+//	void main() {
+//		//function body
+//	}
+// class in java
+//	class Main{
+//		void main() {
+//			//method body
+//		}
+//	}
+
+//java output.
+//System.out.print("Hello world");
+
+//java variables 
+//a=20,b=10;
+//perimeter=2*(a+b)
+//a and b are the variables and the 2 is constant witch is not change
+//public class Main{
+//public static void main(String[] args) {
+//String name="Tony Stark";
+//String name1="Hare krishn";
+//String name2="Radhe Radhe";
+//int age=47;
+//int age1=23;
+//int age2=34;
+//}
+//}
+//Take the input from the user.
+//public class Main{
+//	public static void main(String[] args) {
+//		Scanner sc=new Scanner(System.in);
+//		String name=sc.nextline();
+//		System.out.println(name);
+//	}
+//	
+//}
+// class Main{
+//	public static void main(String[] args) {
+//		Scanner sc=new Scanner(System.in);
+//		System.out.println("Enter the values:");
+//		int a=sc.nextInt();
+//		int b=sc.nextInt();
+//		int sum= a+b;
+//		System.out.println(sum);
+//	}
+//}
+ class Main{
+//public static void main(String [] args) {
+//	Scanner sc=new Scanner(System.in);
+//	System.out.println("Enter the name:");
+//	String name=sc.nextLine();
+//	System.out.println(name);
+//}
+//	 public static void main(String[] args) {
+//		 Scanner sc=new Scanner(System.in);
+//		 System.out.println();
+//		 int a=sc.nextInt();
+//		 int b=sc.nextInt();
+//		 int sum=a+b;
+//		 System.out.println(sum);
+//	 }
+	 
+	 public static void main(String[] args) {
+		 Scanner sc=new Scanner(System.in);
+		 System.out.println("Enter the age: ");
+		 int age=sc.nextInt();
+		 if(age>18) {
+			 System.out.println("adult");
+		 }else {
+			 System.out.println("not adult");
+		 }
+	 }
+}

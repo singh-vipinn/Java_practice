@@ -1,0 +1,28 @@
+
+public class Main_area 
+{
+
+	public static void main(String[] args)
+	{
+	// TODO Auto-generated method stub
+
+		Triangle geo = new Triangle();
+		Rectangle geo1 = new Rectangle();
+		Square geo2 = new Square();
+		Circle geo3 = new Circle();
+		
+		geo.Circle();
+		geo.Square();
+		geo.Rectangle();
+		geo.Triangle();
+		
+		
+		
+	}
+
+	
+		
+}
+	
+
+

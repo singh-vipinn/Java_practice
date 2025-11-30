@@ -1,0 +1,23 @@
+
+public class encapsulations extends Bank_operations 
+{
+
+	public static void main(String[] args) 
+	{
+																	// TODO Auto-generated method stub
+		//creating instance of Account class  
+		
+		encapsulations acc=new encapsulations();  
+	    //setting values through setter methods  
+	    
+	    acc.setAcc_no(89285814);  
+	    acc.setName("Vipin Singh");   
+	    acc.setAmount(10000f);  
+	    //getting values through getter methods 
+	    
+	    System.out.println(acc.getAcc_no());
+	    System.out.println(acc.getName());
+	    System.out.println(acc.getAmount()); 
+	}
+
+}

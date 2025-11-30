@@ -1,0 +1,47 @@
+
+public class Main_area 
+{
+
+	public static void main(String[] args)
+	{
+																		// TODO Auto-generated method stub
+
+		Triangle geometry = Triangle();
+		
+
+		geometry.Circle();
+
+		geometry.Square();
+
+		geometry.Rectangle();
+
+		geometry.Triangle();
+
+		}
+
+	@Override
+	public void Square() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void Circle() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void Rectangle() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void Triangle() {
+		// TODO Auto-generated method stub
+		
+	}
+	}
+
+

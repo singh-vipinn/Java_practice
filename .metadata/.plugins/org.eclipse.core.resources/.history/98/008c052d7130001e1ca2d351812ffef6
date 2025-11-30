@@ -1,0 +1,40 @@
+import java.util.Scanner;
+
+public class Circle implements Area_inf
+{
+
+	
+	public void Circle() 
+	{
+
+		Scanner kb = new Scanner(System.in);
+
+		System.out.println("Enter the radius of the circle");
+
+		double r = kb.nextInt();
+
+		double areaOfCircle = 3.142 * r * r;
+
+		System.out.println("Area of the circle is " + areaOfCircle);
+
+	}
+
+	@Override
+	public void Square() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void Rectangle() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void Triangle() {
+		// TODO Auto-generated method stub
+		
+	}
+	
+}

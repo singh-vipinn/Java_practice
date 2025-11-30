@@ -1,0 +1,32 @@
+package com.javatech.io.patterns;
+
+import java.util.Scanner;
+
+public class Arrays {
+	public static void main(String[] args) {
+		//creating an array method 1.
+//		int[] marks = new int[3];
+//		marks[0]=97;
+//		marks[1]=70;
+//		marks[2]=40;
+//		
+//		//Creating an array of method 2.
+//		int[] marks1= {1,3,4,5,5,6};
+		
+		Scanner sc = new Scanner(System.in);
+		int size = sc.nextInt();
+		
+		int num[] = new int[size];
+		
+		for(int i=0; i<num.length; i++) {
+			num[i] = sc.nextInt();
+		}
+		
+		//
+		for(int i=0; i<num.length; i++) {
+			System.out.print(num[i]+" ");
+			
+		}
+		
+	}
+}

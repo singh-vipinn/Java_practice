@@ -1,0 +1,40 @@
+import java.util.Scanner;
+
+public class Square implements Area_inf
+{
+
+	
+	public void Square() {
+
+		// TODO Auto-generated method stub
+
+		Scanner kb2 = new Scanner(System.in);
+
+		System.out.println("Enter the length of the side of the square");
+
+		double s = kb2.nextInt();
+
+		double areaOfSquare = s * s;
+
+		System.out.println("Area of the square is " + areaOfSquare);
+
+		}
+
+	@Override
+	public void Circle() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void Rectangle() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void Triangle() {
+		// TODO Auto-generated method stub
+		
+	}
+}
